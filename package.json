@@ -1,0 +1,22 @@
+{
+  "name": "@team-programming/comunidade",
+  "version": "1.0.0",
+  "description": "Pacote oficial da comunidade Team Programming",
+  "main": "index.js",
+  "author": "Team Programming",
+  "license": "MIT",
+
+  "homepage": "https://teamprogramming.com.br",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MaikeDeveloper/comunidade.git"
+  },
+
+  "scripts": {
+    "postinstall": "node postinstall.js"
+  },
+
+  "publishConfig": {
+    "access": "public"
+  }
+}
